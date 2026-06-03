@@ -1,0 +1,32 @@
+/* Adaptive for light + dark via Streamlit theme vars */
+
+/* Smooth transitions */
+* { transition: background-color 0.2s, color 0.2s; }
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: var(--background-color) !important;
+    border-right: 1px solid rgba(99, 102, 241, 0.12);
+}
+
+/* Metric cards base */
+.metric-card {
+    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid rgba(99,102,241,0.15);
+}
+
+/* Remove Streamlit default top padding */
+.block-container { padding-top: 1.5rem !important; }
+
+/* Plotly charts transparent bg */
+.js-plotly-plot .plotly .bg { fill: transparent !important; }
+
+/* Tabs */
+[data-baseweb="tab-list"] {
+    gap: 4px;
+}
+[data-baseweb="tab"] {
+    border-radius: 8px 8px 0 0;
+    font-weight: 500;
+}

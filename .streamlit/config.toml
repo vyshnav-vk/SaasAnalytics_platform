@@ -1,0 +1,12 @@
+[theme]
+# Auto-detected from device. Override here if needed.
+# base = "light"   # or "dark"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+enableCORS = false
+
+[browser]
+gatherUsageStats = false
